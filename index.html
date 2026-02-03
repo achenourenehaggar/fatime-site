@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poésie tchadienne.td</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- En-tête -->
+      <header>
+        <h1>Poésie tchadienne.td</h1>
+        <p class="slogan">Recueil de poésies des meilleurs poètes</p>
+      </header>
+
+      <!-- Menu Horizontal -->
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#">Les auteurs</a></li>
+          <li><a href="#">Les poèmes</a></li>
+          <li><a href="#">Les fables F.</a></li>
+          <li><a href="#">Les fables pour Enf.</a></li>
+        </ul>
+      </nav>
+
+      <!-- Corps de la page -->
+      <div class="main-wrapper">
+        <!-- Menu Vertical (ID menuhori) -->
+        <div id="menuhori">
+          <div class="side-block">
+            <h3 class="side-title">Les grands classiques</h3>
+            <ul>
+              <li><a href="#">Les poèmes d'amour</a></li>
+              <li><a href="#">Les poèmes romantiques</a></li>
+              <li><a href="#">Les poèmes dramatiques</a></li>
+            </ul>
+          </div>
+          <div class="side-block">
+            <h3 class="side-title">Les poètes tchadiens</h3>
+            <ul>
+              <li><a href="#">Nimrod Bena Djarang</a></li>
+              <li><a href="#">Idriss Aloma</a></li>
+              <li><a href="#">Eynem Maguergue</a></li>
+              <li><a href="#">Mahamat Saleh H.</a></li>
+              <li><a href="#">Ouaga-Ballé</a></li>
+              <li><a href="#">Samafou Diguilou</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Section Contenu -->
+        <section class="content">
+          <article>
+            <h2>Sur les Berges du Chari :</h2>
+            <img src="surlesbergersduchari.png" alt="Sur les Berges du Chari" />
+            <p>
+              Sur les berges du Chari nous entraîne sur les rives du fleuve qui se jette dans le lac Tchad. L'occasion nous est alors donnée de découvrir des paysages, des ciels, des oiseaux, une terre « qui renoue avec l'eau » ; sans omettre ces êtres qui tirent leur subsistance du fleuve, où se déploient leurs éperviers, et qui connaissent les violents soubresauts de l'Histoire en marche. Nimrod ne passe sous silence ni « la honte noire » des concessions négrières ni la répression qui menace le pays dont il est aujourd'hui un lointain exilé.
+            </p>
+          </article>
+
+          <article>
+            <h2>le caiman noir du Tchad :</h2>
+            <img src="caimannoir.png" alt="Le Caïman Noir" />
+            <p>
+              le présent ouvrage entreprend de faire connaître trois textes : un exposé historique sur le grand souverain du Kanem Bornou, Idriss Aloma ; une épopée, Babemba, qui retrace la manière dont ce chef sénoufo s'opposa aux troupes françaises ; enfin "Néo-africanthropus", poème dans la veine politique de l'auteur qui expose ses idéaux sur l'Afrique.
+            </p>
+          </article>
+
+          <article>
+            <h2>Les enfants des brasiers :</h2>
+            <img src="Les-enfants-des-brasiers-ou-les-cris-de-la-poesie-tchadienne.png" alt="Les Enfants des Brasiers" />
+            <p>
+              Au-delà de la thématique et de quelques remarques générales sur la poésie, le regard critique de l'auteur met en exergue les spécificités esthétiques de chacun des poètes étudiés. Qu'elle allie l'oralité à la prosodie, l'harmonie rythmique au lyrisme, les procédés rhétoriques aux effets stylistiques, la poésie de ................etc, est bien une aventure de langage.
+            </p>
+          </article>
+        </section>
+      </div>
+
+      <!-- Pied de page -->
+      <footer>
+        <div class="footer-nav">
+          <a href="#">Nous contacter</a>
+          <a href="#">Mentions légales</a>
+          <a href="#">Haut de page</a>
+        </div>
+        <p class="copyright">Copyright &copy; <span id="current-year"></span> - Tous droits réservés.</p>
+      </footer>
+    </div>
+    <script>
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

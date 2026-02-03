@@ -1,0 +1,70 @@
+                                                                                         Année 20 25– 2026 
+1 
+ 
+L2- S3 MTIC2                                                                      
+Methodologies de Conception des Sites Web     
+Resp.: Mr. Abdel f. ATIM                                                                                                                                                    
+TP N°2 : 
+ 
+I. Avant -propos  
+Dans ce second TP vous allez créer l’architecture d’un site web de Poésie tchadienne. 
+Dans un premier temps vous allez utiliser le langage HTML pour créer les blocs 
+(parties ou sous -parties) puis le langage CSS pour ajuster/juxtaposer les éléments 
+(blocs) et mettre en forme le site web (la couleur, la taille, la police,..).  
+ 
+II. Travail  à faire  
+ 
+Créer la structure du site web  de la Poésie tchadienne selon le modèle de la figure ci -
+dessous .  
+ 
+ 
+ 
+III. Indications  :  
+Créer les principaux blocs (le code html) de la page  d'accueil  
+Suivez  les Indications  ci-dessous  pour écrire  le code HTML  et CSS de la page d'accueil  
+: 
+ 
+1. Créer un dossier dénommé Poésie sur le disque de stockage de votre poste 
+de travail.  
+2. A l’intérieur de ce dossier, en utilisant l’éditeur de texte Notepad++, créer un 
+
+                                                                                         Année 20 25– 2026 
+2 
+ 
+document HTML ( index.html) et un fichier CSS (style.css) ; 
+3. Créer  la structure  minimale  de la page (index.html)  ; 
+4. Puis créer les principaux  blocs (header,  nav, section,  article,  aside et footer)  
+de la page d'accueil. Ces blocs vont constituer le squelette de vos pages (ou 
+site web) : 
+ Créer le bloc en -tête ( header ), qui contiendra un titre h1  (Poésie 
+tchadienne.td ) et un paragraphe (le slogan = ’’  Recueil de poésies des meilleurs 
+poètes ’’). 
+ Créer le bloc menu horizontal ( nav), qui représentera le menu principal de 
+navigation, avec les éléments de liens  : Accueil, Les auteurs , Les poèmes , Les 
+fables f., les fables pour enf . 
+ Créer un bloc div (avec id= ’’menuhori’’ ) qui contiendra le menu horizontal 
+sur la latéral gauche.  
+ Créer le bloc section  avec trois (03)  articles . chaque article  contiendra  un 
+titre de niveau 2 et un paragraphe avec une image chacun.  
+ Créer le bloc pied de page ( footer ), qui contiendra 3 textes  (sous forme des 
+liens) et un paragraphe de la mention légale .  
+ 
+5. Et appliquer les règles CSS pour améliorer la mise en forme de la page 
+d'accueil  :   
+ Dans la partie en-tête ( header ), faire en sorte que le titre h1  et le 
+paragraphe  s'affichent avec un espacement nécessaire ; 
+ Dans la partie  menu ( nav), faire en sorte que les li du menu principal 
+s'affichent sur la même ligne avec un espacement nécessaire entre ces 
+éléments (li)  ; 
+ Dans la partie corps de la page, faire de telle sorte que  la section  et le 
+menu vertical  (sur la latéral gauche)  puissent s’afficher côte à côte  avec 
+un espacement nécessaire entre eux  ; 
+ Aussi, f aire en sorte que les images  des 3 paragraphes des articles  
+puissent flotter vers la gauche  ; 
+ Et dans la partie pied de page ( footer ), faire de telle sorte que  les trois 
+texte s (liens)  du pied de page puissent s’afficher côtes à côtes.  
+ 
+IV. Contenus  
+L'ensemble  du contenu  texte et les images  à utiliser  pour le TP sont disponibles  sur 
+le disque de stockage de votre poste de travail.  
+ 
